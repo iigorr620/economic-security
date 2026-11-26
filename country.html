@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Економічна безпека Республіки Словенія — Васильєв Ігор Андрійович</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot"></span>
+        <span>Економічна безпека</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Відкрити меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html" class="nav-link">Про автора</a>
+        <a href="country.html" class="nav-link active">Економічна безпека Словенії</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Заголовок та загальна інформація про країну -->
+    <section class="hero hero-compact">
+      <div class="container">
+        <div class="badge">Комплексний індикаторний аналіз • 9 складових економічної безпеки</div>
+        <h1>Економічна безпека Республіки Словенія</h1>
+        <p class="hero-subtitle">
+          Оцінювання стану та динаміки 33 статистичних індикаторів за 9 функціональними складовими економічної безпеки Словенії з порівнянням середніх значень із пороговими інтервалами.
+        </p>
+
+        <div class="country-facts">
+          <div class="fact-item">
+            <span class="fact-label">Офіційна назва</span>
+            <span class="fact-value">Республіка Словенія</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label">Регіон / Інтеграція</span>
+            <span class="fact-value">Центральна Європа • Член ЄС (з 2004), Єврозони (з 2007) та ОЕСР</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label">Столиця та валюта</span>
+            <span class="fact-value">Любляна • Євро (EUR)</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-label">Модель економіки</span>
+            <span class="fact-value">Мала високорозвинена відкрита експортоорієнтована економіка</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ключові макро- та інтегральні показники -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Ключові орієнтири економічної безпеки (останні доступні дані)</h2>
+          <p>Узагальнення провідних показників за 9 функціональними складовими</p>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-name">Рівень інфляції (2025)</span>
+              <span class="status-pill status-optimal">Оптимальний</span>
+            </div>
+            <div class="kpi-value">2,37%</div>
+            <div class="kpi-meta">Середнє 2016–2025: 2,72% • Поріг: [2; 3]%</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-name">Рівень безробіття (2025)</span>
+              <span class="status-pill status-optimal">Оптимальний</span>
+            </div>
+            <div class="kpi-value">3,18%</div>
+            <div class="kpi-meta">Середнє 2016–2025: 4,84% • Поріг: [0; 5]%</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-name">Борг центрального уряду (2025)</span>
+              <span class="status-pill status-danger-abs">Абс. небезпечний</span>
+            </div>
+            <div class="kpi-value">63,7% ВВП</div>
+            <div class="kpi-meta">Середнє 2016–2025: 65,52% • Поріг: &ge;60%</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-name">Покриття експортом імпорту (2025)</span>
+              <span class="status-pill status-optimal">Оптимальний</span>
+            </div>
+            <div class="kpi-value">1,073 разів</div>
+            <div class="kpi-meta">Середнє 2016–2025: 1,094 • Поріг: [1; 1,2]</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-name">Витрати на R&amp;D (2023)</span>
+              <span class="status-pill status-satisfactory">Задовільний</span>
+            </div>
+            <div class="kpi-value">2,13% ВВП</div>
+            <div class="kpi-meta">Середнє 2014–2023: 2,11% • Поріг: [2; 3)%</div>
+          </div>
+
+          <div class="kpi-card">
+            <div class="kpi-top">
+              <span class="kpi-name">Власне енергозабезпечення (2024)</span>
+              <span class="status-pill status-danger">Небезпечний</span>
+            </div>
+            <div class="kpi-value">54,01%</div>
+            <div class="kpi-meta">Середнє 2015–2024: 50,26% • Поріг: [50; 60)%</div>
+          </div>
+        </div>
+
+        <!-- Легенда порогових рівнів -->
+        <div class="legend-bar">
+          <span class="legend-title">Шкала оцінювання рівнів безпеки:</span>
+          <span class="status-pill status-optimal">Оптимальний</span>
+          <span class="status-pill status-satisfactory">Задовільний</span>
+          <span class="status-pill status-unsatisfactory">Незадовільний</span>
+          <span class="status-pill status-critical">Критичний</span>
+          <span class="status-pill status-danger">Небезпечний</span>
+          <span class="status-pill status-danger-abs">Абсолютно небезпечний</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Навігація по 9 складових -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Аналіз динаміки та порогових значень за 9 складовими</h2>
+          <p>Оберіть складову економічної безпеки для перегляду графіків, повної таблиці індикаторів та аналітичних висновків</p>
+        </div>
+
+        <div class="tabs-wrapper" id="componentTabs" role="tablist" aria-label="Складові економічної безпеки"></div>
+
+        <div class="component-panel" id="componentPanel">
+          <!-- Динамічний контент заповнюється через script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Зведена таблиця порогових значень усіх 33 індикаторів -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Зведена матриця індикаторів та порогових інтервалів</h2>
+          <p>Порівняння 10-річних середніх значень усіх досліджених показників Словенії з пороговими критеріями та напрямом тренду</p>
+        </div>
+
+        <div class="filter-bar">
+          <label for="levelFilter">Фільтр за рівнем безпеки:</label>
+          <select id="levelFilter" class="select-control">
+            <option value="all">Усі рівні (32 оцінені індикатори)</option>
+            <option value="optimal">Оптимальний (8)</option>
+            <option value="satisfactory">Задовільний (5)</option>
+            <option value="unsatisfactory">Незадовільний (5)</option>
+            <option value="critical">Критичний (1)</option>
+            <option value="danger">Небезпечний (4)</option>
+            <option value="danger-abs">Абсолютно небезпечний (9)</option>
+          </select>
+        </div>
+
+        <div class="table-responsive">
+          <table class="data-table" id="summaryMatrixTable">
+            <thead>
+              <tr>
+                <th>Складова безпеки</th>
+                <th>Показник (індикатор)</th>
+                <th>Період</th>
+                <th>Останнє знач.</th>
+                <th>Середнє знач.</th>
+                <th>Пороговий інтервал</th>
+                <th>Рівень безпеки</th>
+                <th>Характеристика тренду</th>
+              </tr>
+            </thead>
+            <tbody id="summaryMatrixBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Основні загрози та загальний висновок -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="grid-2">
+          <article class="card">
+            <h2 class="card-title">Основні загрози економічній безпеці Словенії</h2>
+            <ul class="threat-list">
+              <li>
+                <strong>Висока зовнішньоекономічна відкритість (середнє 308,15% ВВП) та низький рівень резервів (0,42 міс. імпорту):</strong>
+                економіка надзвичайно чутлива до коливань попиту на ринках ЄС; членство в Єврозоні нівелює потребу у власних значних валютних резервах, проте робить країну вразливою до зовнішніх торговельних шоків.
+              </li>
+              <li>
+                <strong>Боргове навантаження центрального уряду (63,7% ВВП у 2025 р., середнє 65,52%):</strong>
+                перевищує Маастрихтський та національний пороговий критерій у 60% ВВП, обмежуючи фіскальний простір для стимулювання розвитку.
+              </li>
+              <li>
+                <strong>Дефіцит інвестицій у основний капітал (20,04% ВВП) та низький приплив ПІІ (2,77% ВВП):</strong>
+                недостатнє оновлення основного капіталу та спадний тренд прямих іноземних інвестицій стримують модернізацію реального сектору.
+              </li>
+              <li>
+                <strong>Енергетична імпортозалежність (власне забезпечення — 50,26%):</strong>
+                майже половина енергоресурсів імпортується, що створює цінові та логістичні ризики для промисловості.
+              </li>
+              <li>
+                <strong>Структурні продовольчі дисбаланси:</strong>
+                попри високу калорійність раціону (3200 ккал) та профіцит молока (129%), країна критично залежить від імпорту свинини (самозабезпеченість 35%), картоплі (40%), зерна (0,31 т/особу) та повністю припинила власне промислове виробництво цукру (0%).
+              </li>
+              <li>
+                <strong>Демографічне старіння та зростання демографічного навантаження (57,96% у 2025 р.):</strong>
+                частка населення віком 65+ зросла з 18,51% до 22,21%, що посилює тиск на пенсійну систему, ринок праці та видатки на охорону здоров'я.
+              </li>
+              <li>
+                <strong>Збереження значної частки тіньової економіки (середнє 22,84% офіційного ВВП):</strong>
+                попри поступове зниження, тіньовий сектор зменшує податкову базу держави.
+              </li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h2 class="card-title">Загальний висновок щодо стану економічної безпеки</h2>
+            <p class="text-body">
+              За результатами комплексного аналізу 33 статистичних показників за 9 функціональними складовими стан економічної безпеки Республіки Словенія можна охарактеризувати як <strong>помірно стійкий із вираженими структурними дисбалансами</strong>.
+            </p>
+            <p class="text-body">
+              <strong>Сильні сторони:</strong> Словенія демонструє високу макроекономічну та соціальну стабільність. На оптимальному рівні перебувають рівень безробіття (знизився з 8,0% у 2016 р. до 3,18% у 2025 р.), інфляція (стабілізувалася на рівні 2,37% після сплеску 2022–2023 рр.), коефіцієнт покриття експортом імпорту (1,073), відсутність крайньої бідності (0%), низька частка витрат домогосподарств на харчування (14,24%), висока очікувана тривалість життя (85,0 років у жінок і 79,7 років у чоловіків) та потужний кадровий потенціал науки (5616 дослідників на 1 млн населення).
+            </p>
+            <p class="text-body">
+              <strong>Вразливі зони:</strong> основні виклики зосереджені у фінансовій (державний борг &gt;60% ВВП), інвестиційній (низьке валове нагромадження та ПІІ), енергетичній (імпортозалежність ~46–50%), продовольчій (вузька спеціалізація та імпортозалежність за базовими культурами й м'ясом) та демографічній площинах.
+            </p>
+            <p class="text-body">
+              <strong>Стратегічні пріоритети:</strong> для зміцнення економічної безпеки Словенії доцільно стимулювати інвестиції в основний капітал і високотехнологічні виробництва, продовжувати поступову фіскальну консолідацію для зниження держборгу нижче 60% ВВП, нарощувати частку відновлюваної енергетики та підтримувати внутрішнє агровиробництво й активне довголіття населення.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Джерела статистичних даних -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Джерела статистичних даних та методологічна база</h2>
+          <p>Офіційні міжнародні та національні бази даних, використані під час підготовки аналітичних матеріалів</p>
+        </div>
+        <div class="sources-grid">
+          <a class="source-card" href="https://data.worldbank.org/country/slovenia" target="_blank" rel="noopener noreferrer">
+            <h3>Світовий банк (World Bank Open Data)</h3>
+            <p>ВВП, валове нагромадження, ПІІ, інфляція, безробіття, державний борг, міжнародні резерви, R&amp;D, демографія, охорона здоров'я та освіта.</p>
+            <span class="source-link">data.worldbank.org &nearr;</span>
+          </a>
+          <a class="source-card" href="https://www.imf.org/en/Countries/SVN" target="_blank" rel="noopener noreferrer">
+            <h3>Міжнародний валютний фонд (IMF)</h3>
+            <p>Макроекономічні прогнози, платіжний баланс, фіскальні індикатори та оцінки тіньової економіки.</p>
+            <span class="source-link">imf.org &nearr;</span>
+          </a>
+          <a class="source-card" href="https://ec.europa.eu/eurostat" target="_blank" rel="noopener noreferrer">
+            <h3>Євростат (Eurostat)</h3>
+            <p>Енергетичний баланс, частка відновлюваної енергетики, споживчі витрати домогосподарств, диференціація доходів та зайнятість у ЄС.</p>
+            <span class="source-link">ec.europa.eu/eurostat &nearr;</span>
+          </a>
+          <a class="source-card" href="https://www.fao.org/faostat/" target="_blank" rel="noopener noreferrer">
+            <h3>Продовольча та сільськогосподарська організація ООН (FAOSTAT)</h3>
+            <p>Добова калорійність харчування, урожайність зернових культур та баланси продовольства.</p>
+            <span class="source-link">fao.org/faostat &nearr;</span>
+          </a>
+          <a class="source-card" href="https://www.stat.si/StatWeb/en" target="_blank" rel="noopener noreferrer">
+            <h3>Статистичне управління Республіки Словенія (SURS)</h3>
+            <p>Національні рахунки, сільськогосподарське виробництво та рівень самозабезпеченості продуктами харчування.</p>
+            <span class="source-link">stat.si &nearr;</span>
+          </a>
+          <a class="source-card" href="https://www.arso.gov.si/en/" target="_blank" rel="noopener noreferrer">
+            <h3>Агентство з охорони довкілля Республіки Словенія (ARSO)</h3>
+            <p>Дані щодо промислового виробництва цукру та еколого-енергетичних показників Словенії.</p>
+            <span class="source-link">arso.gov.si &nearr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Васильєв Ігор Андрійович. Усі права захищено.</p>
+      <p class="footer-meta">ДТЕУ • Факультет міжнародної торгівлі та права • Група 23</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
